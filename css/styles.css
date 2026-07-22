@@ -1,0 +1,260 @@
+/* ==========================================
+   TechInventory Cloud
+   styles.css
+   ========================================== */
+
+/* ---------- Configuración General ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f7fa;
+    color:#333;
+
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar{
+
+    background:#0d6efd !important;
+
+}
+
+.navbar-brand{
+
+    font-size:1.4rem;
+    font-weight:bold;
+
+}
+
+/* ---------- Título ---------- */
+
+h1{
+
+    font-weight:bold;
+    color:#0d6efd;
+
+}
+
+/* ---------- Cards ---------- */
+
+.card{
+
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+
+}
+
+.card-header{
+
+    font-size:18px;
+    font-weight:bold;
+
+}
+
+/* ---------- Formularios ---------- */
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 8px rgba(13,110,253,.25);
+
+}
+
+/* ---------- Botones ---------- */
+
+.btn{
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ---------- Tabla ---------- */
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table thead{
+
+    text-align:center;
+
+}
+
+.table tbody td{
+
+    vertical-align:middle;
+    text-align:center;
+
+}
+
+/* ---------- Acciones ---------- */
+
+.btn-warning{
+
+    color:white;
+
+}
+
+.btn-warning:hover{
+
+    color:white;
+
+}
+
+/* ---------- Mensajes ---------- */
+
+.alert{
+
+    border-radius:10px;
+
+}
+
+/* ---------- Modal ---------- */
+
+.modal-content{
+
+    border-radius:15px;
+
+}
+
+.modal-header{
+
+    color:white;
+
+}
+
+/* ---------- Footer (para futuras versiones) ---------- */
+
+footer{
+
+    margin-top:40px;
+    padding:20px;
+    text-align:center;
+    color:#777;
+
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    .navbar-brand{
+
+        font-size:20px;
+
+    }
+
+    .table{
+
+        font-size:14px;
+
+    }
+
+    .btn{
+
+        width:100%;
+        margin-bottom:10px;
+
+    }
+
+}
+
+/* ---------- Animaciones ---------- */
+
+.card{
+
+    animation:aparecer .6s ease;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ---------- Botones de acciones ---------- */
+
+.btn-sm{
+
+    margin:2px;
+
+}
+
+/* ---------- Inputs ---------- */
+
+input[type="number"]{
+
+    text-align:right;
+
+}
+
+/* ---------- Scroll Tabla ---------- */
+
+.table-responsive{
+
+    max-height:450px;
+
+}
+
+/* ---------- Sombra ---------- */
+
+.shadow{
+
+    box-shadow:0 6px 15px rgba(0,0,0,.12)!important;
+
+}
+
+/* ---------- Espaciado ---------- */
+
+.container{
+
+    padding-bottom:40px;
+
+}
